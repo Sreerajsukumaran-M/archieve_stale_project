@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="project_project_add_new_project_stage" model="ir.ui.view">
+        <field name="name">project.project.add.new.project.stage</field>
+        <field name="model">project.project</field>
+        <field name="inherit_id" ref="project.edit_project"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='user_id']" position="after">
+                <field name="task_project_id" domain="domain"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
